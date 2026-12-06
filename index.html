@@ -4,18 +4,16 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Deep | Portfolio</title>
-
+    <title>Deep Kevadiya | Portfolio</title>
     <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
-    <!-- NAVBAR -->
+    <!-- Navbar -->
     <nav class="navbar">
-        <h2 class="logo">Deep.dev</h2>
+        <div class="logo">Deep<span>.</span></div>
 
-        <div class="menu">
+        <div class="nav-links">
             <a href="#home">Home</a>
             <a href="#about">About</a>
             <a href="#skills">Skills</a>
@@ -23,160 +21,110 @@
             <a href="#contact">Contact</a>
         </div>
 
-        <a href="#contact" class="nav-btn">Hire Me</a>
+        <button id="theme-btn">Light Mode</button>
     </nav>
 
-
-    <!-- HERO SECTION -->
-    <section class="hero" id="home">
-
+    <!-- Hero -->
+    <section id="home" class="hero">
         <div class="hero-content">
-            <p class="greeting">HELLO, I'M</p>
-
-            <h1>Deep Kevadiya</h1>
-
+            <p class="intro">HELLO, I'M</p>
+            <h1 id="heading">Deep Kevadiya</h1>
             <h2>Aspiring Software Developer</h2>
 
-            <p class="hero-description">
-                I enjoy solving problems, learning new technologies
-                and building useful applications.
-                Currently focusing on C++, DSA and Web Development.
+            <p class="description">
+                I enjoy solving problems, building projects
+                and learning new technologies.
             </p>
 
-            <div class="hero-buttons">
-                <a href="#projects" class="primary-btn">View Projects</a>
-                <a href="#contact" class="secondary-btn">Contact Me</a>
-            </div>
+            <a href="#projects" class="primary-btn">Explore My Work</a>
         </div>
-
     </section>
 
-
-    <!-- ABOUT SECTION -->
-    <section class="section" id="about">
-
+    <!-- About -->
+    <section id="about" class="section">
         <h2 class="section-title">About Me</h2>
 
         <div class="about-card">
             <p>
-                I am an Information and Communication Technology
-                student passionate about software development.
-
-                I enjoy competitive programming, data structures
-                and algorithms, and developing websites.
-
-                My goal is to become a skilled software engineer
-                and build impactful products.
+                I am an ICT engineering student passionate about
+                software development, competitive programming
+                and web development.
+            </p>
+            <p>
+                Currently improving my Data Structures and
+                Algorithms skills while building projects.
             </p>
         </div>
-
     </section>
 
-
-    <!-- SKILLS SECTION -->
-    <section class="section" id="skills">
-
+    <!-- Skills -->
+    <section id="skills" class="section">
         <h2 class="section-title">My Skills</h2>
 
         <div class="skills-grid">
-
-            <div class="skill-card">
-                <h3>C++</h3>
-                <p>Programming and problem solving</p>
-            </div>
-
-            <div class="skill-card">
-                <h3>DSA</h3>
-                <p>Data Structures and Algorithms</p>
-            </div>
-
-            <div class="skill-card">
-                <h3>HTML</h3>
-                <p>Web page structure</p>
-            </div>
-
-            <div class="skill-card">
-                <h3>CSS</h3>
-                <p>Web page styling</p>
-            </div>
-
+            <div class="skill-card">C++</div>
+            <div class="skill-card">Data Structures</div>
+            <div class="skill-card">Algorithms</div>
+            <div class="skill-card">HTML</div>
+            <div class="skill-card">CSS</div>
+            <div class="skill-card">JavaScript</div>
         </div>
-
     </section>
 
-
-    <!-- PROJECTS SECTION -->
-    <section class="section" id="projects">
-
+    <!-- Projects -->
+    <section id="projects" class="section">
         <h2 class="section-title">My Projects</h2>
 
         <div class="projects-grid">
 
             <div class="project-card">
-                <h3>Portfolio Website</h3>
-
+                <h3>Personal Portfolio</h3>
                 <p>
-                    A personal website created using HTML and CSS
-                    to showcase my skills and projects.
+                    A responsive personal portfolio built using
+                    HTML, CSS and JavaScript.
                 </p>
-
-                <span>HTML | CSS</span>
+                <span>HTML • CSS • JavaScript</span>
             </div>
 
             <div class="project-card">
                 <h3>DSA Practice</h3>
-
                 <p>
-                    A collection of data structure and algorithm
-                    problems solved using C++.
+                    My journey of solving programming problems
+                    and improving problem-solving skills.
                 </p>
-
-                <span>C++ | DSA</span>
+                <span>C++ • DSA</span>
             </div>
 
             <div class="project-card">
-                <h3>Future Project</h3>
-
+                <h3>Coming Soon</h3>
                 <p>
-                    Currently learning and working towards
-                    building more interesting applications.
+                    More interesting projects will be added here.
                 </p>
-
-                <span>Coming Soon</span>
+                <span>In Progress</span>
             </div>
 
         </div>
-
     </section>
 
-
-    <!-- CONTACT SECTION -->
-    <section class="section" id="contact">
-
+    <!-- Contact -->
+    <section id="contact" class="section">
         <h2 class="section-title">Contact Me</h2>
 
-        <p class="contact-description">
-            Have an opportunity or want to connect?
-            Send me a message.
-        </p>
+        <div class="contact-card">
+            <p>Interested in working together? Get in touch!</p>
 
-        <form class="contact-form">
-
-            <input type="text" placeholder="Your Name" required>
-
-            <input type="email" placeholder="Your Email" required>
-
-            <textarea placeholder="Your Message" required></textarea>
-
-            <button type="submit">Send Message</button>
-
-        </form>
-
+            <a href="mailto:your-email@example.com"
+               class="primary-btn">
+                Send Email
+            </a>
+        </div>
     </section>
-    <!-- FOOTER -->
+
+    <!-- Footer -->
     <footer>
-        <p>© 2026 Deep Kevadiya. All rights reserved.</p>
+        <p>© <span id="year"></span> Deep Kevadiya. All rights reserved.</p>
     </footer>
 
+    <script src="script.js"></script>
 </body>
 </html>
